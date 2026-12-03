@@ -10,7 +10,7 @@ url: "https://matsuri-o.github.io"
 baseurl: ""
 
 # researchmap から最後に内容を写した日（フッターに表示されます）
-last_synced: 2026-10-12
+last_synced: 2026-12-03
 
 permalink: pretty
 markdown: kramdown
